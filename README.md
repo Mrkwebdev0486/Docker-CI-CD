@@ -17,3 +17,7 @@ A PHP application running in a Docker Compose environment.
 - `index.php` - Application entry point.
 - `.env` - Stores local environment variables.
 - `.gitignore` - Prevents sensitive files from being committed.
+
+## Development Status
+
+Currently setting up the Docker Compose environment and preparing for PHP-to-MySQL connectivity.
