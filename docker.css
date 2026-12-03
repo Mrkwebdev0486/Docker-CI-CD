@@ -1,0 +1,91 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+
+body{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+header{
+    padding: 1em 0;
+    background-color: #000;
+    
+}
+
+nav ul{
+    display: flex;
+}
+
+nav li{
+    margin-left: 35px;
+    color: #fff;
+    list-style: none;
+    font-size: 20px;
+}
+
+
+footer{
+    text-align: center;
+    padding: 1em 0;
+    background-color: #000;
+    color: #fff;
+}
+
+
+
+
+.form-container h1{
+    text-align: center;
+    margin-top: 50px;
+   
+    
+}
+
+
+form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    justify-self: center;
+    margin-top: 5em;
+    gap: 25px;
+  
+}
+
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+  
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"]{
+    padding: 15px;
+    border-radius: 5px;
+    width: 450px;
+    font-size: 16px;
+}
+
+label{
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+
+button{
+    width: 250px;
+    padding: 15px;
+    align-self: left;
+    
+}

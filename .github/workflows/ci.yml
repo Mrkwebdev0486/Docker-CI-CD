@@ -1,0 +1,68 @@
+name: PHP CI
+
+
+on:
+ push:
+   branches:
+     - main
+
+ pull_request:
+   branches:
+      - main
+
+
+jobs:
+  ubuntu-check:
+     runs-on: ubuntu-latest
+
+
+     steps:
+       - name: Checkout repository
+         uses: actions/checkout@v4
+
+       - name: Set up PHP
+         uses: shivammathur/setup-php@v2
+         with:
+            php-version: '8.4'   
+
+
+       - name: Check PHP Syntax
+         run: php -l index.php      
+
+  
+  windows-check:
+      runs-on: windows-latest
+
+
+      steps:
+        - name: Checkout repository
+          uses: actions/checkout@v4
+
+
+        - name: Set up PHP
+          uses: shivammathur/setup-php@v2
+          with:
+             php-version: '8.4'   
+
+
+        - name: Check PHP Syntax
+          run: php -l index.php      
+       
+ 
+  macos-check:
+      runs-on: macos-latest
+
+
+      steps:
+        - name: Checkout repository
+          uses: actions/checkout@v4
+
+
+        - name: Set up PHP
+          uses: shivammathur/setup-php@v2
+          with:
+             php-version: '8.4'   
+
+
+        - name: Check PHP Syntax
+          run: php -l index.php     
